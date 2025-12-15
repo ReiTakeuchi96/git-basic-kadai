@@ -1,0 +1,13 @@
+PS C:\Users\PC20210037> mkdir git_challenge
+PS C:\Users\PC20210037> cd git_challenge
+PS C:\Users\PC20210037\git_challenge> git init
+Initialized empty Git repository in C:/Users/PC20210037/git_challenge/.git/
+PS C:\Users\PC20210037\git_challenge> git add hello_world.txt
+PS C:\Users\PC20210037\git_challenge> git commit -m "hello_world.txtを追加"
+PS C:\Users\PC20210037\git_challenge> git add hello_world.txt
+PS C:\Users\PC20210037\git_challenge> git commit -m "日本語訳を追記"
+[main 2644b31] 日本語訳を追記
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+PS C:\Users\PC20210037\git_challenge> git log --oneline
+2644b31 (HEAD -> main) 日本語訳を追記
+483f315 hello_world.txtを追加
