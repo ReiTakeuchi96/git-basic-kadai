@@ -1,13 +1,30 @@
 PS C:\Users\PC20210037> mkdir git_challenge
+
+
+    ディレクトリ: C:\Users\PC20210037
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----        2025/12/15     15:16                git_challenge
+
+
 PS C:\Users\PC20210037> cd git_challenge
 PS C:\Users\PC20210037\git_challenge> git init
 Initialized empty Git repository in C:/Users/PC20210037/git_challenge/.git/
+PS C:\Users\PC20210037\git_challenge> echo "Hello, world!" >> hello_world.txt
 PS C:\Users\PC20210037\git_challenge> git add hello_world.txt
 PS C:\Users\PC20210037\git_challenge> git commit -m "hello_world.txtを追加"
+[main (root-commit) e0e9d73] hello_world.txtを追加
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 hello_world.txt
+PS C:\Users\PC20210037\git_challenge> echo "こんにちは、世界！" >> hello_world.txt
 PS C:\Users\PC20210037\git_challenge> git add hello_world.txt
 PS C:\Users\PC20210037\git_challenge> git commit -m "日本語訳を追記"
-[main 2644b31] 日本語訳を追記
- 1 file changed, 2 insertions(+), 1 deletion(-)
+[main 695bd65] 日本語訳を追記
+ 1 file changed, 0 insertions(+), 0 deletions(-)
 PS C:\Users\PC20210037\git_challenge> git log --oneline
-2644b31 (HEAD -> main) 日本語訳を追記
-483f315 hello_world.txtを追加
+695bd65 (HEAD -> main) 日本語訳を追記
+e0e9d73 hello_world.txtを追加
+ 
+ 
